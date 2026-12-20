@@ -1,12 +1,13 @@
 package org.conetex.runtime.instrument.metrics.cost;
 
+import org.conetex.runtime.instrument.collection.AvlMap;
 import org.conetex.runtime.instrument.collection.AvlTree;
 import org.conetex.runtime.instrument.counter.Counter;
 import org.conetex.runtime.instrument.counter.LongLimits;
 
 public class CountOpcodes {
 
-    public static final AvlTree.Map<String, Counter> COUNTERS = new AvlTree.Map<>();
+    public static final AvlMap<String, Counter> COUNTERS = new AvlMap<>();
 
     private final static LongLimits CONFIG_MIN_MAX = new LongLimits(0L, Long.MAX_VALUE);
 
